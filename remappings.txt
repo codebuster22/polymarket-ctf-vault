@@ -1,0 +1,8 @@
+@openzeppelin/=node_modules/@openzeppelin/
+@gnosis.pm/=node_modules/@gnosis.pm/
+forge-std/=node_modules/forge-std/src/
+polymarket-ctf-exchange/=node_modules/polymarket-ctf-exchange/
+solady/=node_modules/polymarket-ctf-exchange/lib/solady/src/
+solmate/=node_modules/polymarket-ctf-exchange/lib/solmate/src/
+ds-test/=node_modules/ds-test/src/
+openzeppelin-solidity/=node_modules/openzeppelin-solidity/

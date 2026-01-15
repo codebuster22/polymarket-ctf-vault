@@ -1,0 +1,16 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["node_modules", "lib"]
+auto_detect_solc = true
+evm_version = "paris"
+
+# Remappings for CTF contract (uses openzeppelin-solidity instead of @openzeppelin)
+remappings = [
+    "@openzeppelin/=node_modules/@openzeppelin/",
+    "openzeppelin-solidity/=node_modules/@openzeppelin/",
+    "@gnosis.pm/=node_modules/@gnosis.pm/",
+    "forge-std/=node_modules/forge-std/src/",
+]
+
+# See more config options https://github.com/foundry-rs/foundry/blob/master/crates/config/README.md#all-options
